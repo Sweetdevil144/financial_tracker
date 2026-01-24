@@ -1,0 +1,166 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Roboto+Mono:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* fstat - Mono Finance Theme
+     * A sophisticated monochromatic palette with subtle warmth
+     * Conveys trust, precision, and financial intelligence
+     */
+    
+    /* Core Colors - Elegant Monochrome */
+    --background: 0 0% 99%;
+    --foreground: 0 0% 9%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 9%;
+    
+    /* Primary - Deep Graphite with Warmth */
+    --primary: 0 0% 12%;
+    --primary-foreground: 0 0% 98%;
+    
+    /* Secondary - Soft Gray */
+    --secondary: 0 0% 96%;
+    --secondary-foreground: 0 0% 20%;
+    
+    /* Muted - Subtle Backgrounds */
+    --muted: 0 0% 96%;
+    --muted-foreground: 0 0% 45%;
+    
+    /* Accent - Warm Charcoal */
+    --accent: 0 0% 94%;
+    --accent-foreground: 0 0% 12%;
+    
+    /* Status Colors */
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 9%;
+    
+    /* Borders & Inputs */
+    --border: 0 0% 90%;
+    --input: 0 0% 90%;
+    --ring: 0 0% 12%;
+
+    /* Charts - Monochrome Spectrum */
+    --chart-1: 0 0% 15%;
+    --chart-2: 0 0% 30%;
+    --chart-3: 0 0% 45%;
+    --chart-4: 0 0% 60%;
+    --chart-5: 0 0% 75%;
+
+    /* Sidebar */
+    --sidebar: 0 0% 98%;
+    --sidebar-foreground: 0 0% 9%;
+    --sidebar-primary: 0 0% 12%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 0 0% 94%;
+    --sidebar-accent-foreground: 0 0% 12%;
+    --sidebar-border: 0 0% 90%;
+    --sidebar-ring: 0 0% 12%;
+
+    /* Fonts - Roboto Mono + IBM Plex Sans for headings */
+    --font-sans: 'Roboto Mono', ui-monospace, monospace;
+    --font-mono: 'Roboto Mono', ui-monospace, monospace;
+    --font-heading: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+
+    /* Shadows - Subtle and Professional */
+    --shadow-2xs: 0 1px 2px hsl(0 0% 0% / 0.04);
+    --shadow-xs: 0 1px 3px hsl(0 0% 0% / 0.06);
+    --shadow-sm: 0 2px 4px hsl(0 0% 0% / 0.06), 0 1px 2px hsl(0 0% 0% / 0.04);
+    --shadow: 0 4px 6px -1px hsl(0 0% 0% / 0.08), 0 2px 4px -1px hsl(0 0% 0% / 0.04);
+    --shadow-md: 0 6px 10px -2px hsl(0 0% 0% / 0.08), 0 3px 5px -2px hsl(0 0% 0% / 0.04);
+    --shadow-lg: 0 10px 20px -4px hsl(0 0% 0% / 0.10), 0 4px 8px -4px hsl(0 0% 0% / 0.04);
+    --shadow-xl: 0 20px 30px -6px hsl(0 0% 0% / 0.12), 0 8px 12px -6px hsl(0 0% 0% / 0.04);
+    --shadow-2xl: 0 25px 50px -12px hsl(0 0% 0% / 0.25);
+
+    /* Misc */
+    --tracking-normal: -0.01em;
+    --spacing: 0.25rem;
+    --radius: 0.625rem;
+  }
+
+  .dark {
+    /* Dark Mode - Deep Charcoal Finance */
+    --background: 0 0% 6%;
+    --foreground: 0 0% 94%;
+    --card: 0 0% 9%;
+    --card-foreground: 0 0% 94%;
+    --popover: 0 0% 9%;
+    --popover-foreground: 0 0% 94%;
+    
+    --primary: 0 0% 98%;
+    --primary-foreground: 0 0% 9%;
+    
+    --secondary: 0 0% 14%;
+    --secondary-foreground: 0 0% 80%;
+    
+    --muted: 0 0% 14%;
+    --muted-foreground: 0 0% 55%;
+    
+    --accent: 0 0% 18%;
+    --accent-foreground: 0 0% 90%;
+    
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+    --success: 142 70% 45%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 9%;
+    
+    --border: 0 0% 18%;
+    --input: 0 0% 18%;
+    --ring: 0 0% 85%;
+
+    --chart-1: 0 0% 90%;
+    --chart-2: 0 0% 75%;
+    --chart-3: 0 0% 60%;
+    --chart-4: 0 0% 45%;
+    --chart-5: 0 0% 30%;
+
+    --sidebar: 0 0% 8%;
+    --sidebar-foreground: 0 0% 94%;
+    --sidebar-primary: 0 0% 98%;
+    --sidebar-primary-foreground: 0 0% 9%;
+    --sidebar-accent: 0 0% 14%;
+    --sidebar-accent-foreground: 0 0% 90%;
+    --sidebar-border: 0 0% 18%;
+    --sidebar-ring: 0 0% 85%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-sans);
+    letter-spacing: var(--tracking-normal);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
